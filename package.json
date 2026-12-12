@@ -1,0 +1,33 @@
+{
+  "name": "authzcheck",
+  "version": "0.1.0",
+  "description": "Audit code for authorization flaws: wildcard roles, missing ownership checks, unguarded admin routes, IDOR-prone lookups",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "authzcheck": "bin/authzcheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "authz",
+    "rbac",
+    "idor",
+    "security",
+    "audit",
+    "access-control",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
